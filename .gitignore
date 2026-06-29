@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and large artifacts
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+*.npz
+
+# Logs and experiment outputs
+runs/
+wandb/
+outputs/
+checkpoints/
+logs/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
